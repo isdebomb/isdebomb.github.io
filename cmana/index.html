@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CMANA 2026 Rooted In</title>
-<meta name="claude:search" content="Conference website for CMANA 2026, the 14th Annual Student and Young Professionals Conference, themed Rooted In: Christ, Self, Community, in Nashville, December 18 to 20, 2026. Visitors browse the live weekend schedule, speakers and bios, workshop rooms and discussion questions, a meeting room map, breakout sessions, career fair specialties, things to do in Nashville and sponsors. Parchment and navy design with a golden tree and cross, like an event program or conference app.">
+<meta name="claude:search" content="Conference website for CMANA 2026, the 14th Annual Student and Young Professionals Conference, themed Rooted In: Christ, Self, Community, in Nashville, December 18 to 20, 2026. Visitors browse the live weekend schedule, speakers and bios, workshop rooms and discussion questions, a meeting room map, breakout sessions with their rooms, career fair specialties, things to do in Nashville and sponsors. Parchment and navy design with a golden tree and cross, like an event program or conference app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -167,7 +167,7 @@ li.now .badge.n,li.next .badge.x{display:inline-block}
         <li data-s="2026-12-19T13:30" data-e="2026-12-19T15:00"><time>1:30 – 3:00 PM</time><div><b>Lunch</b><span class="badge n">Now</span><span class="badge x">Up next</span></div></li>
         <li class="key" data-s="2026-12-19T15:00" data-e="2026-12-19T17:15"><time>3:00 – 5:15 PM</time><div><b>Breakout Sessions</b><span class="badge n">Now</span><span class="badge x">Up next</span><p>Two rounds: 3:00 – 4:00 PM and 4:15 – 5:15 PM</p>
           <ul class="bo">
-            <li><a href="#b1">More Than Your Credentials</a></li><li><a href="#b2">The Legal Side of Healthcare</a></li><li><a href="#b3">Smart Insurance Planning and Investing</a></li><li><a href="#b4">Leading Where You Are</a></li><li><a href="#b5">Service That Lasts</a></li><li><a href="#b6">Rooted in the Real World</a></li><li><a href="#b7">Two Careers, One Life</a></li>
+            <li><a href="#b1">More Than Your Credentials</a> <span class="rm">· Chattanooga</span></li><li><a href="#b2">The Legal Side of Healthcare</a> <span class="rm">· Salon A</span></li><li><a href="#b3">Smart Insurance Planning and Investing</a> <span class="rm">· Salon B</span></li><li><a href="#b4">Leading Where You Are</a> <span class="rm">· Salon C</span></li><li><a href="#b5">Service That Lasts</a> <span class="rm">· Salon E (Main Ballroom)</span></li><li><a href="#b6">Rooted in the Real World</a> <span class="rm">· Salon D</span></li><li><a href="#b7">Two Careers, One Life</a> <span class="rm">· Memphis</span></li>
           </ul></div></li>
         <li data-s="2026-12-19T17:15" data-e="2026-12-19T19:00"><time>5:15 – 7:00 PM</time><div><b><a href="#career" style="color:inherit">Career Fair &amp; Research Competition</a></b><span class="badge n">Now</span><span class="badge x">Up next</span></div></li>
         <li data-s="2026-12-19T19:00" data-e="2026-12-19T20:00"><time>7:00 – 8:00 PM</time><div><b>Dinner</b><span class="badge n">Now</span><span class="badge x">Up next</span></div></li>
@@ -264,6 +264,10 @@ details.bio li{margin-bottom:6px}
 .bos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px;align-items:start}
 .bx{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:10px}
 .bx .no{font:800 15px var(--serif);color:var(--gold)}
+.bxh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.room{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:4px 14px 4px 10px;border-radius:999px;background:var(--band);color:#f3ead6;font-weight:800;font-size:14px;text-decoration:none}
+.room svg{width:16px;height:16px;color:#f0cf7c;flex:none}
+.bo .rm{color:var(--muted);font-weight:600}
 .bx h3{font-size:21px}
 .bx>p{margin:0;color:var(--muted);font-size:15.5px}
 .faces{display:flex;flex-wrap:wrap;gap:12px 16px;margin-top:4px}
@@ -466,10 +470,10 @@ dialog.wide img{width:auto;max-width:none;height:min(72vh,760px);max-height:none
     </div>
 
     <h3 class="rh" id="breakout-sessions">Breakout sessions</h3>
-    <p class="lede">Saturday in two rounds, 3:00 – 4:00 PM and 4:15 – 5:15 PM. Rooms will be posted here and in the WhatsApp group.</p>
+    <p class="lede">Saturday in two rounds, 3:00 – 4:00 PM and 4:15 – 5:15 PM. Tap a room name to find it on the map.</p>
     <div class="bos">
       <article class="bx" id="b1">
-        <span class="no">Breakout 1 of 7</span>
+        <div class="bxh"><span class="no">Breakout 1 of 7</span><a class="room" href="#map" aria-label="Room: Chattanooga, see map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Chattanooga</a></div>
         <h3>More Than Your Credentials: Identity, Mental Health &amp; Burnout</h3>
         <p>Exploring identity beyond professional achievements, navigating burnout, and nurturing mental and spiritual well-being throughout a career in healthcare.</p>
         <div class="faces"><div class="face"><img src="img/mirhom.jpg" alt=""><b>Dr. Mena Mirhom, MD, FAPA</b></div><div class="face"><img src="img/tadrous-c.jpg" alt=""><b>Dr. Kathreen Tadrous, MD</b></div></div>
@@ -480,7 +484,7 @@ dialog.wide img{width:auto;max-width:none;height:min(72vh,760px);max-height:none
         <button class="flyer" data-src="img/b1.jpg">View flyer</button>
       </article>
       <article class="bx" id="b2">
-        <span class="no">Breakout 2 of 7</span>
+        <div class="bxh"><span class="no">Breakout 2 of 7</span><a class="room" href="#map" aria-label="Room: Salon A, see map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Salon A</a></div>
         <h3>The Legal Side of Healthcare: Tax Structuring and Contract Negotiation</h3>
         <div class="chips"><span class="tag">Sponsored by Youssef PLLC</span></div>
         <div class="faces"><div class="face"><img src="img/youssef.jpg" alt=""><b>Remon Youssef</b></div></div>
@@ -490,7 +494,7 @@ dialog.wide img{width:auto;max-width:none;height:min(72vh,760px);max-height:none
         <button class="flyer" data-src="img/b2.jpg">View flyer</button>
       </article>
       <article class="bx" id="b3">
-        <span class="no">Breakout 3 of 7</span>
+        <div class="bxh"><span class="no">Breakout 3 of 7</span><a class="room" href="#map" aria-label="Room: Salon B, see map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Salon B</a></div>
         <h3>Smart Insurance Planning and Investing for Healthcare Professionals</h3>
         <div class="chips"><span class="tag">Sponsored by Blue Ocean Wealth Solutions</span></div>
         <p>Confused about disability, life, and other kinds of insurance? This session provides guidance on how and when to approach insurance as a healthcare professional.</p>
@@ -498,7 +502,7 @@ dialog.wide img{width:auto;max-width:none;height:min(72vh,760px);max-height:none
         <button class="flyer" data-src="img/b3.jpg">View flyer</button>
       </article>
       <article class="bx" id="b4">
-        <span class="no">Breakout 4 of 7</span>
+        <div class="bxh"><span class="no">Breakout 4 of 7</span><a class="room" href="#map" aria-label="Room: Salon C, see map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Salon C</a></div>
         <h3>Leading Where You Are: Building Teams &amp; Shaping Healthcare</h3>
         <p>Moving from individual contributor to leader; leading without a title; navigating conflict; making difficult decisions; and building a healthy team culture.</p>
         <div class="faces"><div class="face"><img src="img/ashamalla.jpg" alt=""><b>Dr. Hani Ashamalla, MD</b></div><div class="face"><img src="img/fanous.jpg" alt=""><b>Dr. Andrew Fanous, MD</b></div><div class="face"><img src="img/isaac.jpg" alt=""><b>Dr. Victor W. Isaac, MD</b></div></div>
@@ -510,7 +514,7 @@ dialog.wide img{width:auto;max-width:none;height:min(72vh,760px);max-height:none
         <button class="flyer" data-src="img/b4.jpg">View flyer</button>
       </article>
       <article class="bx" id="b5">
-        <span class="no">Breakout 5 of 7</span>
+        <div class="bxh"><span class="no">Breakout 5 of 7</span><a class="room" href="#map" aria-label="Room: Salon E (Main Ballroom), see map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Salon E (Main Ballroom)</a></div>
         <h3>Service That Lasts: From Local Needs to Global Missions</h3>
         <p>Connecting disability service, dental missions, and local clinical service; listening to community priorities; maintaining continuity; and finding realistic ways to serve throughout training and practice.</p>
         <div class="faces"><div class="face"><img src="img/ghobrial.jpg" alt=""><b>Dr. Monica Ghobrial, DDS</b></div><div class="face"><img src="img/fahmy.jpg" alt=""><b>Heba Fahmy</b></div><div class="face"><img src="img/ebrahim.jpg" alt=""><b>Fr. Daniel Ebrahim</b></div></div>
@@ -522,7 +526,7 @@ dialog.wide img{width:auto;max-width:none;height:min(72vh,760px);max-height:none
         <button class="flyer" data-src="img/b5.jpg">View flyer</button>
       </article>
       <article class="bx" id="b6">
-        <span class="no">Breakout 6 of 7</span>
+        <div class="bxh"><span class="no">Breakout 6 of 7</span><a class="room" href="#map" aria-label="Room: Salon D, see map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Salon D</a></div>
         <h3>Rooted in the Real World: Faith, Discernment &amp; Life’s Big Decisions</h3>
         <p>An honest conversation about staying close to Christ while navigating demanding careers, relationships, uncertainty, and the expectations of others.</p>
         <div class="faces"><div class="face"><img src="img/ghaly.jpg" alt=""><b>Fr. Theodore Ghaly</b></div><div class="face"><img src="img/hanna.jpg" alt=""><b>Fr. David Hanna</b></div></div>
@@ -533,7 +537,7 @@ dialog.wide img{width:auto;max-width:none;height:min(72vh,760px);max-height:none
         <button class="flyer" data-src="img/b6.jpg">View flyer</button>
       </article>
       <article class="bx" id="b7">
-        <span class="no">Breakout 7 of 7</span>
+        <div class="bxh"><span class="no">Breakout 7 of 7</span><a class="room" href="#map" aria-label="Room: Memphis, see map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Memphis</a></div>
         <h3>Two Careers, One Life: Navigating Marriage &amp; Medicine</h3>
         <p>Navigating marriage and family while pursuing two demanding careers in medicine; supporting each other’s ambitions; making intentional time for one another; navigating sacrifices and difficult seasons; and keeping Christ at the center of their relationship.</p>
         <div class="faces"><div class="face"><img src="img/elsakr.jpg" alt=""><b>Dr. Joseph Elsakr, MD, PhD</b></div><div class="face"><img src="img/huang.jpg" alt=""><b>Dr. Jennifer Huang, MD, M.Ed</b></div></div>
