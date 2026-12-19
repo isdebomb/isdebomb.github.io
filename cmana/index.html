@@ -48,7 +48,7 @@ h3{font:700 20px/1.25 var(--serif);margin:0}
   <div class="wrap">
     <a class="brand" href="#home"><img src="img/seal.png" alt="CMANA seal"><b>CMANA 2026</b></a>
     <nav class="nav" aria-label="Sections">
-      <a href="#info">Info</a><a href="#schedule">Schedule</a><a href="#speakers">Speakers</a><a href="#breakouts">Workshops</a><a href="#breakout-sessions">Breakouts</a><a href="#career">Career fair</a><a href="#nashville">Day out</a><a href="#sponsors">Sponsors</a>
+      <a href="#info">Info</a><a href="#schedule">Schedule</a><a href="#speakers">Speakers</a><a href="#workshops">Workshops</a><a href="#breakouts">Breakouts</a><a href="#career">Career fair</a><a href="#nashville">Day out</a><a href="#sponsors">Sponsors</a>
     </nav>
   </div>
 </header>
@@ -159,11 +159,11 @@ li.now .badge.n,li.next .badge.x{display:inline-block}
         <li data-s="2026-12-19T07:30" data-e="2026-12-19T08:30"><time>7:30 – 8:30 AM</time><div><b>Morning Prayers | Breakfast</b><span class="badge n">Now</span><span class="badge x">Up next</span></div></li>
         <li data-s="2026-12-19T08:30" data-e="2026-12-19T09:15"><time>8:30 – 9:15 AM</time><div><b>Praise and Worship | Welcome to CMANA</b><span class="badge n">Now</span><span class="badge x">Up next</span></div></li>
         <li class="key" data-s="2026-12-19T09:15" data-e="2026-12-19T10:00"><time>9:15 – 10:00 AM</time><div><b>Lecture 2: Rooted to Bear Fruit</b><span class="badge n">Now</span><span class="badge x">Up next</span><p class="who">Fr. Theodore Ghaly &amp; David Guirguis</p></div></li>
-        <li data-s="2026-12-19T10:15" data-e="2026-12-19T11:00"><time>10:15 – 11:00 AM</time><div><b>Workshop 1</b><span class="badge n">Now</span><span class="badge x">Up next</span><p>Rooted in Christ and Rooted to Bear Fruit · <a href="#workshops">Rooms</a> · <a href="#guides">Questions</a></p></div></li>
+        <li data-s="2026-12-19T10:15" data-e="2026-12-19T11:00"><time>10:15 – 11:00 AM</time><div><b>Workshop 1</b><span class="badge n">Now</span><span class="badge x">Up next</span><p>Rooted in Christ and Rooted to Bear Fruit · <a href="#rooms">Rooms</a> · <a href="#guides">Questions</a></p></div></li>
         <li data-s="2026-12-19T11:15" data-e="2026-12-19T11:30"><time>11:15 – 11:30 AM</time><div><b>Missions Info Session</b><span class="badge n">Now</span><span class="badge x">Up next</span></div></li>
         <li class="key" data-s="2026-12-19T11:30" data-e="2026-12-19T12:15"><time>11:30 AM – 12:15 PM</time><div><b>Lecture 3: Rooted in Community</b><span class="badge n">Now</span><span class="badge x">Up next</span><p class="who">Fr. David Hanna</p></div></li>
         <li data-s="2026-12-19T12:15" data-e="2026-12-19T12:30"><time>12:15 – 12:30 PM</time><div><b>Local Chapter Info Session</b><span class="badge n">Now</span><span class="badge x">Up next</span></div></li>
-        <li data-s="2026-12-19T12:45" data-e="2026-12-19T13:30"><time>12:45 – 1:30 PM</time><div><b>Workshop 2</b><span class="badge n">Now</span><span class="badge x">Up next</span><p>Rooted in Community · <a href="#workshops">Rooms</a> · <a href="#guides">Questions</a></p></div></li>
+        <li data-s="2026-12-19T12:45" data-e="2026-12-19T13:30"><time>12:45 – 1:30 PM</time><div><b>Workshop 2</b><span class="badge n">Now</span><span class="badge x">Up next</span><p>Rooted in Community · <a href="#rooms">Rooms</a> · <a href="#guides">Questions</a></p></div></li>
         <li data-s="2026-12-19T13:30" data-e="2026-12-19T15:00"><time>1:30 – 3:00 PM</time><div><b>Lunch</b><span class="badge n">Now</span><span class="badge x">Up next</span></div></li>
         <li class="key" data-s="2026-12-19T15:00" data-e="2026-12-19T17:15"><time>3:00 – 5:15 PM</time><div><b>Breakout Sessions</b><span class="badge n">Now</span><span class="badge x">Up next</span><p>Two rounds: 3:00 – 4:00 PM and 4:15 – 5:15 PM</p>
           <ul class="bo">
@@ -262,7 +262,8 @@ details.bio li{margin-bottom:6px}
 .rooms b{font:700 21px/1.2 var(--serif)}
 .rooms small{color:#ddd5c4;font-size:14px}
 .bos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px;align-items:start}
-.bx{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.brk{background:var(--paper);border-block:1px solid var(--line)}
+.bx{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:10px}
 .bx .no{font:800 15px var(--serif);color:var(--gold)}
 .bxh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
 .room{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:4px 14px 4px 10px;border-radius:999px;background:var(--band);color:#f3ead6;font-weight:800;font-size:14px;text-decoration:none}
@@ -311,15 +312,15 @@ dialog.wide img{width:auto;max-width:none;height:min(72vh,760px);max-height:none
 @media(min-width:1100px){dialog.wide img{width:100%;height:auto;max-height:82vh}}
 .flyer{align-self:flex-start;font:inherit;font-weight:800;font-size:15px;background:none;border:0;color:var(--gold);cursor:pointer;padding:10px 0;text-decoration:underline;text-underline-offset:3px}
 </style>
-<section class="band" id="breakouts">
+<section class="band" id="workshops">
   <div class="wrap">
-    <h2>Workshops &amp; breakouts</h2>
-    <p class="lede">Two small-group workshops on Saturday, built around one tree exercise, then seven breakout sessions in the afternoon.</p>
+    <h2>Workshops</h2>
+    <p class="lede">Two small-group workshops on Saturday, built around one tree exercise. Bring your tree from Workshop 1 to Workshop 2.</p>
     <div class="ws">
       <div><b>Workshop 1</b><span>Saturday, 10:15 – 11:00 AM · Rooted in Christ and Rooted to Bear Fruit</span></div>
       <div><b>Workshop 2</b><span>Saturday, 12:45 – 1:30 PM · Rooted in Community</span></div>
     </div>
-    <h3 class="rh" id="workshops">Workshop rooms</h3>
+    <h3 class="rh" id="rooms">Workshop rooms</h3>
     <p class="lede" style="margin-bottom:0">Find your group number below.</p>
     <div class="rooms">
       <div><span>Groups 1 &amp; 2</span><b>Salon A</b></div>
@@ -469,8 +470,13 @@ dialog.wide img{width:auto;max-width:none;height:min(72vh,760px);max-height:none
       </details>
     </div>
 
-    <h3 class="rh" id="breakout-sessions">Breakout sessions</h3>
-    <p class="lede">Saturday in two rounds, 3:00 – 4:00 PM and 4:15 – 5:15 PM. Tap a room name to find it on the map.</p>
+  </div>
+</section>
+
+<section class="band brk" id="breakouts">
+  <div class="wrap">
+    <h2>Breakout sessions</h2>
+    <p class="lede">Seven sessions on Saturday in two rounds, 3:00 – 4:00 PM and 4:15 – 5:15 PM. Tap a room name to find it on the map.</p>
     <div class="bos">
       <article class="bx" id="b1">
         <div class="bxh"><span class="no">Breakout 1 of 7</span><a class="room" href="#map" aria-label="Room: Chattanooga, see map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Chattanooga</a></div>
